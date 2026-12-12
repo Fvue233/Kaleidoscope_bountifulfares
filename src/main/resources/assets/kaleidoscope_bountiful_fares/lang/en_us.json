@@ -2,20 +2,22 @@
   "itemGroup.kaleidoscope_bountiful_fares": "Kaleidoscope:BountifulFares",
 
   "block.kaleidoscope_bountiful_fares.water_cup": "Water Cup",
-  "tooltip.kaleidoscope_bountiful_fares.water_cup.maxim": "A simple cup of water, pure and refreshing",
+  "tooltip.bountifulfares.water_cup.maxim": "A simple cup of water, pure and refreshing",
 
   "block.kaleidoscope_bountiful_fares.green_tea": "Green Tea",
-  "tooltip.kaleidoscope_bountiful_fares.green_tea.maxim": "Fresh and refreshing, a gentle breeze in a cup",
+  "tooltip.bountifulfares.green_tea_cup.maxim": "Fresh and refreshing, a gentle breeze in a cup",
   "block.kaleidoscope_bountiful_fares.black_tea": "Black Tea",
-  "tooltip.kaleidoscope_bountiful_fares.black_tea.maxim": "Rich and mellow, warming the body and mind",
+  "tooltip.bountifulfares.black_tea_cup.maxim": "Rich and mellow, warming the body and mind",
   "block.kaleidoscope_bountiful_fares.chamomile_tea": "Chamomile Tea",
-  "tooltip.kaleidoscope_bountiful_fares.chamomile_tea.maxim": "Soothing floral aroma, calming the restless mind",
+  "tooltip.bountifulfares.chamomile_tea_cup.maxim": "Soothing floral aroma, calming the restless mind",
   "block.kaleidoscope_bountiful_fares.honeysuckle_tea": "Honeysuckle Tea",
-  "tooltip.kaleidoscope_bountiful_fares.honeysuckle_tea.maxim": "Sweet and cool, dispelling heat and bringing comfort",
+  "tooltip.bountifulfares.honeysuckle_tea_cup.maxim": "Sweet and cool, dispelling heat and bringing comfort",
   "block.kaleidoscope_bountiful_fares.bellflower_tea": "Bellflower Tea",
-  "tooltip.kaleidoscope_bountiful_fares.bellflower_tea.maxim": "Delicate floral scent, sharpening the senses",
+  "tooltip.bountifulfares.bellflower_tea_cup.maxim": "Delicate floral scent, sharpening the senses",
   "block.kaleidoscope_bountiful_fares.torchflower_tea": "Torchflower Tea",
-  "tooltip.kaleidoscope_bountiful_fares.torchflower_tea.maxim": "Warm and vibrant, like carrying a flame within",
+  "tooltip.bountifulfares.torchflower_tea_cup.maxim": "Warm and vibrant, like carrying a flame within",
+  "block.kaleidoscope_bountiful_fares.mistletoe_tea": "Mistletoe Tea",
+  "tooltip.bountifulfares.mistletoe_tea_cup.maxim": "Evergreen blessing, warmth in every sip",
 
   "block.kaleidoscope_bountiful_fares.orange_platter": "Orange Platter",
   "tooltip.kaleidoscope_cookery.orange_platter": "Fresh oranges arranged on a plate",
@@ -36,8 +38,6 @@
   "block.kaleidoscope_bountiful_fares.passion_platter": "Passion Fruit Platter",
   "tooltip.kaleidoscope_cookery.passion_platter": "Simple fruit, simple delight",
 
-
-
   "item.kaleidoscope_bountiful_fares.ceramic_kitchen_knife": "Ceramic Kitchen Knife",
 
   "item.kaleidoscope_bountiful_fares.green_tea_bag": "Green Tea Bag",
@@ -46,12 +46,5 @@
   "item.kaleidoscope_bountiful_fares.honeysuckle_tea_bag": "Honeysuckle Tea Bag",
   "item.kaleidoscope_bountiful_fares.bellflower_tea_bag": "Bellflower Tea Bag",
   "item.kaleidoscope_bountiful_fares.torchflower_tea_bag": "Torchflower Tea Bag",
-
-
-  "effect.kaleidoscope_bountiful_fares.green_tea_buff": "Removes: Stupor \\ Hunger \\ Acidic",
-  "effect.kaleidoscope_bountiful_fares.black_tea_buff": "Removes: Weakness \\ Slowness \\ Acidic",
-  "effect.kaleidoscope_bountiful_fares.bellflower_tea_buff": "Removes: Levitation \\ Slowness \\ Acidic",
-  "effect.kaleidoscope_bountiful_fares.chamomile_tea_buff": "Removes: Confusion \\ Poison \\ Acidic",
-  "effect.kaleidoscope_bountiful_fares.honeysuckle_tea_buff": "Removes: Wither \\ Weakness \\ Acidic",
-  "effect.kaleidoscope_bountiful_fares.torchflower_tea_buff": "Removes: Darkness \\ Blindness \\ Acidic"
+  "item.kaleidoscope_bountiful_fares.mistletoe_tea_bag": "Mistletoe Tea Bag"
 }

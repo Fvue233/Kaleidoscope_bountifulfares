@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "kaleidoscope_chinesefood"
+    }
+  ],
   "type": "kaleidoscope_chinesefood:pickle_jar",
   "ingredients": [
     {

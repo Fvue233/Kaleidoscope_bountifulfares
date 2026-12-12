@@ -2,20 +2,22 @@
   "itemGroup.kaleidoscope_bountiful_fares": "森罗物语:丰饶食记",
 
   "block.kaleidoscope_bountiful_fares.water_cup": "水杯",
-  "tooltip.kaleidoscope_bountiful_fares.water_cup.maxim": "一杯清水，纯净而清凉",
+  "tooltip.bountifulfares.water_cup.maxim": "一杯清水，纯净而清凉",
 
   "block.kaleidoscope_bountiful_fares.green_tea": "绿茶",
-  "tooltip.kaleidoscope_bountiful_fares.green_tea.maxim": "清新淡雅，如春风拂面",
+  "tooltip.bountifulfares.green_tea_cup.maxim": "清新淡雅，如春风拂面",
   "block.kaleidoscope_bountiful_fares.black_tea": "红茶",
-  "tooltip.kaleidoscope_bountiful_fares.black_tea.maxim": "醇厚温润，暖身暖心",
+  "tooltip.bountifulfares.black_tea_cup.maxim": "醇厚温润，暖身暖心",
   "block.kaleidoscope_bountiful_fares.chamomile_tea": "洋甘菊花茶",
-  "tooltip.kaleidoscope_bountiful_fares.chamomile_tea.maxim": "安神宁心，花香舒缓烦躁",
+  "tooltip.bountifulfares.chamomile_tea_cup.maxim": "安神宁心，花香舒缓烦躁",
   "block.kaleidoscope_bountiful_fares.honeysuckle_tea": "金银花茶",
-  "tooltip.kaleidoscope_bountiful_fares.honeysuckle_tea.maxim": "甘甜清凉，清热解毒",
+  "tooltip.bountifulfares.honeysuckle_tea_cup.maxim": "甘甜清凉，清热解毒",
   "block.kaleidoscope_bountiful_fares.bellflower_tea": "风铃草花茶",
-  "tooltip.kaleidoscope_bountiful_fares.bellflower_tea.maxim": "花香清幽，凝神静气",
+  "tooltip.bountifulfares.bellflower_tea_cup.maxim": "花香清幽，凝神静气",
   "block.kaleidoscope_bountiful_fares.torchflower_tea": "火炬花茶",
-  "tooltip.kaleidoscope_bountiful_fares.torchflower_tea.maxim": "热情洋溢，如携烈焰于心",
+  "tooltip.bountifulfares.torchflower_tea_cup.maxim": "热情洋溢，如携烈焰于心",
+  "block.kaleidoscope_bountiful_fares.mistletoe_tea": "槲寄生花茶",
+  "tooltip.bountifulfares.mistletoe_tea_cup.maxim": "枝头常青，祝福满怀",
 
   "block.kaleidoscope_bountiful_fares.orange_platter": "橙子拼盘",
   "tooltip.kaleidoscope_cookery.orange_platter": "鲜橙切片，摆盘精致",
@@ -44,12 +46,5 @@
   "item.kaleidoscope_bountiful_fares.honeysuckle_tea_bag": "金银花茶包",
   "item.kaleidoscope_bountiful_fares.bellflower_tea_bag": "风铃草花茶包",
   "item.kaleidoscope_bountiful_fares.torchflower_tea_bag": "火炬花茶包",
-
-
-  "effect.kaleidoscope_bountiful_fares.green_tea_buff": "移除：§c麻痹 \\ 饥饿 \\ 酸性",
-  "effect.kaleidoscope_bountiful_fares.black_tea_buff": "移除：§c虚弱 \\ 缓慢 \\ 酸性",
-  "effect.kaleidoscope_bountiful_fares.bellflower_tea_buff": "移除：§c飘浮 \\ 缓慢 \\ 酸性",
-  "effect.kaleidoscope_bountiful_fares.chamomile_tea_buff": "移除：§c反胃 \\ 中毒 \\ 酸性",
-  "effect.kaleidoscope_bountiful_fares.honeysuckle_tea_buff": "移除：§c凋零 \\ 虚弱 \\ 酸性",
-  "effect.kaleidoscope_bountiful_fares.torchflower_tea_buff": "移除：§c黑暗 \\ 失明 \\ 酸性"
+  "item.kaleidoscope_bountiful_fares.mistletoe_tea_bag": "槲寄生茶包"
 }

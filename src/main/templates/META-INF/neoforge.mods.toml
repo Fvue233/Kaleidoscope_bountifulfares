@@ -1,0 +1,46 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="Fvue233, ChinaEX123"
+description='''
+Bountiful fares and Kaleidoscope Cookery Compat
+'''
+
+[[mixins]]
+config="${mod_id}.mixins.json"
+
+#[[accessTransformers]]
+#file="META-INF/accesstransformer.cfg"
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.kaleidoscope_bountiful_fares]]
+    modId="kaleidoscope_cookery"
+    type="required"
+    versionRange="[1.7.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.kaleidoscope_bountiful_fares]]
+    modId="bountifulfares"
+    type="required"
+    versionRange="[3.1.2,)"
+    ordering="AFTER"
+    side="BOTH"

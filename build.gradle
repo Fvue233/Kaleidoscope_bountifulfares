@@ -1,7 +1,7 @@
 plugins {
     id 'java-library'
     id 'maven-publish'
-    id 'net.neoforged.moddev' version '2.0.146'
+    id 'net.neoforged.moddev' version '2.0.150'
     id 'idea'
 }
 
@@ -19,26 +19,23 @@ sourceSets.main.resources {
 }
 
 repositories {
-    exclusiveContent {
-        forRepository {
-            maven {
-                name = "Modrinth"
-                url = "https://api.modrinth.com/maven"
-            }
-        }
-        // forRepositories(fg.repository) // Uncomment when using ForgeGradle
-        filter {
-            includeGroup "maven.modrinth"
+    clear()
+    maven { name = 'ForgeCDN'; url = 'https://neoforged.forgecdn.net/releases'}
+    maven { name = 'ForgeCDNMojang'; url = 'https://neoforged.forgecdn.net/mojang-meta'}
+    maven { name = 'Mojang'; url = 'https://libraries.minecraft.net/'}
+
+    mavenLocal()
+    maven {
+        url "https://cursemaven.com"
+        content {
+            includeGroup "curse.maven"
         }
     }
-    exclusiveContent {
-        forRepository {
-            maven {
-                url "https://cursemaven.com"
-            }
-        }
-        filter {
-            includeGroup "curse.maven"
+    maven {
+        name = "Modrinth"
+        url = "https://api.modrinth.com/maven"
+        content {
+            includeGroup "maven.modrinth"
         }
     }
 }
@@ -98,24 +95,13 @@ configurations {
 }
 
 dependencies {
-    //bountiful fares
-    implementation "maven.modrinth:bgDhVmqz:6oD2aKnX"
-    implementation "maven.modrinth:YgrSDjlb:mobA3Cfl"
+    implementation "curse.maven:kaleidoscope-cookery-1309203:9788736"
+    implementation "curse.maven:bountiful-fares-972289:10209731"
+    implementation "curse.maven:nexuslib-1279113:9962091"
+    implementation "curse.maven:no-mans-land-538493:9310995"
 
-    //kaleidoscope Tavern / Cookery
-    //implementation "maven.modrinth:r9RZvhiJ:W9ILsQt7"
-    implementation "maven.modrinth:v17FatAc:TqaHu4Ma"
-
-    //kaleidoscope Chinesefood
-    compileOnly "maven.modrinth:cuIIkdlx:7E95Xl5j"
-
-    //bountiful-pears
-    compileOnly "curse.maven:bountiful-pears-1610018:8474130"
-
-    //nomansland
-    compileOnly "curse.maven:no-mans-land-538493:8359457"
-
-
+    implementation "curse.maven:jei-238222:7420587"
+    implementation "curse.maven:jade-324717:8591319"
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {

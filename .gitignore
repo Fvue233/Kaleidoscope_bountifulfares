@@ -1,7 +1,7 @@
 .gradle
 build/
 !gradle/wrapper/gradle-wrapper.jar
-
+!**/src/**/build/
 
 .idea/
 *.iws
@@ -32,5 +32,3 @@ run/
 **/src/generated/**/.cache/
 repo/
 !**/src/**/repo/
-111/
-**/111/

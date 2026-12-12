@@ -7,7 +7,9 @@ import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.block.Block;
 
 public class KBFTiers {
+
     public static final Tier CERAMIC = new Tier() {
+
         @Override
         public int getUses() {
             return 250;
@@ -42,7 +44,4 @@ public class KBFTiers {
             return null;
         }
     };
-
-    public KBFTiers() {
-    }
 }
