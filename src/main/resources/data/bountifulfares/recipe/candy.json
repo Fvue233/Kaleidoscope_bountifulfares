@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:structure_void"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:structure_void"
+  }
+}

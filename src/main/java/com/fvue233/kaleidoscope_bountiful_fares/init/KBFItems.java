@@ -1,16 +1,27 @@
 package com.fvue233.kaleidoscope_bountiful_fares.init;
 
-import com.github.ysbbbbbb.kaleidoscopecookery.item.KitchenKnifeItem;
+import com.fvue233.kaleidoscope_bountiful_fares.block.KbfKitchenKnifeItem;
+import com.github.ysbbbbbb.kaleidoscopecookery.item.CandiedSkewerItem;
+import com.github.ysbbbbbb.kaleidoscopecookery.item.FruitSkewerItem;
+import net.minecraft.world.food.FoodProperties;
+import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
-import net.minecraft.world.item.Item;
 
 public interface KBFItems {
    DeferredRegister.Items ITEMS = DeferredRegister.createItems("kaleidoscope_bountiful_fares");
 
    /** 陶瓷厨刀 */
-   DeferredItem<Item> CERAMIC_KITCHEN_KNIFE = ITEMS.register("ceramic_kitchen_knife", () -> new KitchenKnifeItem(KBFTiers.CERAMIC));
+   DeferredItem<Item> CERAMIC_KITCHEN_KNIFE = ITEMS.register("ceramic_kitchen_knife", () -> new KbfKitchenKnifeItem(KBFTiers.CERAMIC));
+
+    /** 青金石莓串 */
+   DeferredItem<Item> LAPISBERRIES_SKEWER = ITEMS.register("lapisberries_skewer",
+           () -> new FruitSkewerItem(new FoodProperties.Builder().nutrition(4).saturationModifier(0.1F).alwaysEdible().build()));
+    /** 裹糖青金石莓串 */
+   DeferredItem<Item> CANDIED_LAPISBERRIES_SKEWER = ITEMS.register("candied_lapisberries_skewer",
+           () -> new CandiedSkewerItem(KBFBlocks.CANDIED_LAPISBERRIES_SKEWER_UPRIGHT::get, KBFBlocks.CANDIED_LAPISBERRIES_SKEWER_SIDE::get,
+                   new FoodProperties.Builder().nutrition(16).saturationModifier(0.3F).alwaysEdible().build()));
 
     /** 绿茶茶包 */
    DeferredItem<Item> GREEN_TEA_BAG = ITEMS.register("green_tea_bag", () -> new Item(new Item.Properties()));

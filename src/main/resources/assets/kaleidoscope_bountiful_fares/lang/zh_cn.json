@@ -1,9 +1,7 @@
 {
   "itemGroup.kaleidoscope_bountiful_fares": "森罗物语:丰饶食记",
-
   "block.kaleidoscope_bountiful_fares.water_cup": "水杯",
   "tooltip.bountifulfares.water_cup.maxim": "一杯清水，纯净而清凉",
-
   "block.kaleidoscope_bountiful_fares.green_tea": "绿茶",
   "tooltip.bountifulfares.green_tea_cup.maxim": "清新淡雅，如春风拂面",
   "block.kaleidoscope_bountiful_fares.black_tea": "红茶",
@@ -18,7 +16,6 @@
   "tooltip.bountifulfares.torchflower_tea_cup.maxim": "热情洋溢，如携烈焰于心",
   "block.kaleidoscope_bountiful_fares.mistletoe_tea": "槲寄生花茶",
   "tooltip.bountifulfares.mistletoe_tea_cup.maxim": "枝头常青，祝福满怀",
-
   "block.kaleidoscope_bountiful_fares.orange_platter": "橙子拼盘",
   "tooltip.kaleidoscope_cookery.orange_platter": "鲜橙切片，摆盘精致",
   "block.kaleidoscope_bountiful_fares.plum_platter": "李子拼盘",
@@ -37,14 +34,18 @@
   "tooltip.kaleidoscope_cookery.pear_platter": "一盘清梨，一口清甜自在",
   "block.kaleidoscope_bountiful_fares.passion_platter": "百香果拼盘",
   "tooltip.kaleidoscope_cookery.passion_platter": "独一份的酸甜，简单也很美好",
-
   "item.kaleidoscope_bountiful_fares.ceramic_kitchen_knife": "陶瓷厨刀",
-
   "item.kaleidoscope_bountiful_fares.green_tea_bag": "绿茶茶包",
   "item.kaleidoscope_bountiful_fares.black_tea_bag": "红茶茶包",
   "item.kaleidoscope_bountiful_fares.chamomile_tea_bag": "洋甘菊茶包",
   "item.kaleidoscope_bountiful_fares.honeysuckle_tea_bag": "金银花茶包",
   "item.kaleidoscope_bountiful_fares.bellflower_tea_bag": "风铃草花茶包",
   "item.kaleidoscope_bountiful_fares.torchflower_tea_bag": "火炬花茶包",
-  "item.kaleidoscope_bountiful_fares.mistletoe_tea_bag": "槲寄生茶包"
+  "item.kaleidoscope_bountiful_fares.mistletoe_tea_bag": "槲寄生茶包",
+  "block.kaleidoscope_bountiful_fares.candied_lapisberries_skewer_upright": "裹糖青金石莓串",
+  "block.kaleidoscope_bountiful_fares.candied_lapisberries_skewer_side": "裹糖青金石莓串",
+  "item.kaleidoscope_bountiful_fares.lapisberries_skewer": "青金石莓串",
+  "item.kaleidoscope_bountiful_fares.candied_lapisberries_skewer": "裹糖青金石莓串",
+  "tooltip.kaleidoscope_bountiful_fares.candied_lapisberries_skewer": "酸甜可口，裹着糖浆的酥脆小食",
+  "tooltip.kaleidoscope_bountiful_fares.scarecrow_farmland_protection": "保护 16 格内的耕地"
 }

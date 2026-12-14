@@ -58,6 +58,8 @@ public class KBFCreativeTabs {
                         }
 
                         output.accept(KBFItems.CERAMIC_KITCHEN_KNIFE.get());
+                        output.accept(KBFItems.LAPISBERRIES_SKEWER.get());
+                        output.accept(KBFItems.CANDIED_LAPISBERRIES_SKEWER.get());
                     })
                     .build());
 

@@ -1,9 +1,7 @@
 {
   "itemGroup.kaleidoscope_bountiful_fares": "Kaleidoscope:BountifulFares",
-
   "block.kaleidoscope_bountiful_fares.water_cup": "Water Cup",
   "tooltip.bountifulfares.water_cup.maxim": "A simple cup of water, pure and refreshing",
-
   "block.kaleidoscope_bountiful_fares.green_tea": "Green Tea",
   "tooltip.bountifulfares.green_tea_cup.maxim": "Fresh and refreshing, a gentle breeze in a cup",
   "block.kaleidoscope_bountiful_fares.black_tea": "Black Tea",
@@ -18,7 +16,6 @@
   "tooltip.bountifulfares.torchflower_tea_cup.maxim": "Warm and vibrant, like carrying a flame within",
   "block.kaleidoscope_bountiful_fares.mistletoe_tea": "Mistletoe Tea",
   "tooltip.bountifulfares.mistletoe_tea_cup.maxim": "Evergreen blessing, warmth in every sip",
-
   "block.kaleidoscope_bountiful_fares.orange_platter": "Orange Platter",
   "tooltip.kaleidoscope_cookery.orange_platter": "Fresh oranges arranged on a plate",
   "block.kaleidoscope_bountiful_fares.plum_platter": "Plum Platter",
@@ -37,14 +34,18 @@
   "tooltip.kaleidoscope_cookery.pear_platter": "A plate of fresh pears, a sip of sweet serenity",
   "block.kaleidoscope_bountiful_fares.passion_platter": "Passion Fruit Platter",
   "tooltip.kaleidoscope_cookery.passion_platter": "Simple fruit, simple delight",
-
   "item.kaleidoscope_bountiful_fares.ceramic_kitchen_knife": "Ceramic Kitchen Knife",
-
   "item.kaleidoscope_bountiful_fares.green_tea_bag": "Green Tea Bag",
   "item.kaleidoscope_bountiful_fares.black_tea_bag": "Black Tea Bag",
   "item.kaleidoscope_bountiful_fares.chamomile_tea_bag": "Chamomile Tea Bag",
   "item.kaleidoscope_bountiful_fares.honeysuckle_tea_bag": "Honeysuckle Tea Bag",
   "item.kaleidoscope_bountiful_fares.bellflower_tea_bag": "Bellflower Tea Bag",
   "item.kaleidoscope_bountiful_fares.torchflower_tea_bag": "Torchflower Tea Bag",
-  "item.kaleidoscope_bountiful_fares.mistletoe_tea_bag": "Mistletoe Tea Bag"
+  "item.kaleidoscope_bountiful_fares.mistletoe_tea_bag": "Mistletoe Tea Bag",
+  "block.kaleidoscope_bountiful_fares.candied_lapisberries_skewer_upright": "Candied Lapisberries Skewer",
+  "block.kaleidoscope_bountiful_fares.candied_lapisberries_skewer_side": "Candied Lapisberries Skewer",
+  "item.kaleidoscope_bountiful_fares.lapisberries_skewer": "Lapisberries Skewer",
+  "item.kaleidoscope_bountiful_fares.candied_lapisberries_skewer": "Candied Lapisberries Skewer",
+  "tooltip.kaleidoscope_bountiful_fares.candied_lapisberries_skewer": "Sweet and tangy, a crunchy treat coated in syrup",
+  "tooltip.kaleidoscope_bountiful_fares.scarecrow_farmland_protection": "Protects farmland within 16 blocks"
 }

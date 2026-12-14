@@ -1,8 +1,11 @@
 package com.fvue233.kaleidoscope_bountiful_fares;
 
+import com.fvue233.kaleidoscope_bountiful_fares.config.KBFCommonConfig;
+import com.fvue233.kaleidoscope_bountiful_fares.init.KBFBlocks;
 import com.fvue233.kaleidoscope_bountiful_fares.init.KBFCreativeTabs;
 import com.fvue233.kaleidoscope_bountiful_fares.init.KBFItems;
 import com.fvue233.kaleidoscope_bountiful_fares.init.KBFPlate;
+import com.fvue233.kaleidoscope_bountiful_fares.init.KBFRecipes;
 import com.fvue233.kaleidoscope_bountiful_fares.init.KBFTeacups;
 import com.mojang.logging.LogUtils;
 import net.minecraft.resources.ResourceLocation;
@@ -18,9 +21,12 @@ public class KaleidoscopeBountifulFares {
 
     public KaleidoscopeBountifulFares(IEventBus modEventBus, ModContainer modContainer) {
         KBFTeacups.register(modEventBus);
+        KBFBlocks.register(modEventBus);
         KBFPlate.init();
+        KBFRecipes.register(modEventBus);
         KBFCreativeTabs.register(modEventBus);
         KBFItems.register(modEventBus);
+        modContainer.registerConfig(net.neoforged.fml.config.ModConfig.Type.COMMON, KBFCommonConfig.SPEC);
     }
 
     public static ResourceLocation id(String name) {
