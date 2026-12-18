@@ -1,0 +1,39 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"render_type": "cutout",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "kaleidoscope_bountiful_fares:block/plate/passion_fruit_platter1",
+		"particle": "kaleidoscope_bountiful_fares:block/plate/passion_fruit_platter1"
+	},
+	"elements": [
+		{
+			"name": "bb_main",
+			"from": [5.55, 0, 4.65],
+			"to": [10.55, 5, 9.65],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.05, 2.5, 7.15]},
+			"faces": {
+				"north": {"uv": [9, 6.5, 11.5, 9], "texture": "#0"},
+				"east": {"uv": [9, 6.5, 11.5, 9], "texture": "#0"},
+				"south": {"uv": [9, 6.5, 11.5, 9], "texture": "#0"},
+				"west": {"uv": [9, 6.5, 11.5, 9], "texture": "#0"},
+				"up": {"uv": [9, 6.5, 11.5, 9], "rotation": 270, "texture": "#0"},
+				"down": {"uv": [9, 6.5, 11.5, 9], "rotation": 90, "texture": "#0"}
+			}
+		},
+		{
+			"from": [4, 4, 7],
+			"to": [6, 6, 7],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 4, 7]},
+			"faces": {
+				"north": {"uv": [11.5, 7, 12.5, 8], "texture": "#0"},
+				"east": {"uv": [12.5, 7, 12.5, 8], "texture": "#0"},
+				"south": {"uv": [11.5, 7, 12.5, 8], "texture": "#0"},
+				"west": {"uv": [0, 0, 0, 1], "texture": "#0"},
+				"up": {"uv": [11.5, 7, 12.5, 7], "texture": "#0"},
+				"down": {"uv": [11.5, 8, 12.5, 8], "texture": "#0"}
+			}
+		}
+	]
+}

@@ -57,6 +57,12 @@ public class KBFCreativeTabs {
                             output.accept(PlateRegistry.getItem(KBFPlate.PEAR_PLATTER));
                         }
 
+                        if (ModList.get().isLoaded("kaleidoscope_orchards")) {
+                            output.accept(KBFItems.PASSION_SLICES);
+                            output.accept(KBFItems.PLUM_SLICES);
+                            output.accept(KBFItems.HOARY_APPLE_SLICES);
+                        }
+
                         output.accept(KBFItems.CERAMIC_KITCHEN_KNIFE.get());
                         output.accept(KBFItems.LAPISBERRIES_SKEWER.get());
                         output.accept(KBFItems.CANDIED_LAPISBERRIES_SKEWER.get());

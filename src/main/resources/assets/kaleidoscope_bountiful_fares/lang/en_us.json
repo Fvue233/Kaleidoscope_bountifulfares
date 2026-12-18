@@ -47,5 +47,8 @@
   "item.kaleidoscope_bountiful_fares.lapisberries_skewer": "Lapisberries Skewer",
   "item.kaleidoscope_bountiful_fares.candied_lapisberries_skewer": "Candied Lapisberries Skewer",
   "tooltip.kaleidoscope_bountiful_fares.candied_lapisberries_skewer": "Sweet and tangy, a crunchy treat coated in syrup",
-  "tooltip.kaleidoscope_bountiful_fares.scarecrow_farmland_protection": "Protects farmland within 16 blocks"
+  "tooltip.kaleidoscope_bountiful_fares.scarecrow_farmland_protection": "Protects farmland within 16 blocks",
+  "item.kaleidoscope_bountiful_fares.passion_slices": "Passion Slices",
+  "item.kaleidoscope_bountiful_fares.hoary_apple_slices": "Hoary Apple Slices",
+  "item.kaleidoscope_bountiful_fares.plum_slices": "Plum Slices"
 }

@@ -98,10 +98,11 @@ dependencies {
     implementation "curse.maven:kaleidoscope-cookery-1309203:9788736"
     implementation "curse.maven:bountiful-fares-972289:10209731"
     implementation "curse.maven:nexuslib-1279113:9962091"
-    implementation "curse.maven:no-mans-land-538493:9310995"
+    compileOnly "curse.maven:no-mans-land-538493:9310995"
+    compileOnly "curse.maven:kaleidoscope-orchard-1846235:10131425"
 
-    implementation "curse.maven:jei-238222:7420587"
-    implementation "curse.maven:jade-324717:8591319"
+    compileOnly "curse.maven:jei-238222:7420587"
+    compileOnly "curse.maven:jade-324717:8591319"
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {

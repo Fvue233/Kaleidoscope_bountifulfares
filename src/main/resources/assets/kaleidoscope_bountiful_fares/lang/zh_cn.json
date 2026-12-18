@@ -47,5 +47,8 @@
   "item.kaleidoscope_bountiful_fares.lapisberries_skewer": "青金石莓串",
   "item.kaleidoscope_bountiful_fares.candied_lapisberries_skewer": "裹糖青金石莓串",
   "tooltip.kaleidoscope_bountiful_fares.candied_lapisberries_skewer": "酸甜可口，裹着糖浆的酥脆小食",
-  "tooltip.kaleidoscope_bountiful_fares.scarecrow_farmland_protection": "保护 16 格内的耕地"
+  "tooltip.kaleidoscope_bountiful_fares.scarecrow_farmland_protection": "保护 16 格内的耕地",
+  "item.kaleidoscope_bountiful_fares.passion_slices": "百香果果切",
+  "item.kaleidoscope_bountiful_fares.hoary_apple_slices": "朽老苹果果切",
+  "item.kaleidoscope_bountiful_fares.plum_slices": "李子果切"
 }

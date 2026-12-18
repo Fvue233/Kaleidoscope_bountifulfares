@@ -1,0 +1,37 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "bountifulfares:block/hanging_orange",
+		"particle": "bountifulfares:block/hanging_orange"
+	},
+	"elements": [
+		{
+			"name": "bb_main",
+			"from": [7, 6, 9],
+			"to": [9, 8, 9],
+			"rotation": {"angle": 22.5, "axis": "z", "origin": [8, 7, 9]},
+			"faces": {
+				"north": {"uv": [9, 4, 10, 5], "texture": "#0"},
+				"east": {"uv": [23, 14, 23, 16], "texture": "#0"},
+				"south": {"uv": [9, 4, 10, 5], "rotation": 90, "texture": "#0"},
+				"west": {"uv": [23, 14, 23, 16], "texture": "#0"},
+				"up": {"uv": [23, 14, 25, 14], "texture": "#0"},
+				"down": {"uv": [23, 14, 25, 14], "texture": "#0"}
+			}
+		},
+		{
+			"from": [5, 0, 6],
+			"to": [11, 6, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 9]},
+			"faces": {
+				"north": {"uv": [8, 0, 11, 3], "texture": "#0"},
+				"east": {"uv": [8, 0, 11, 3], "texture": "#0"},
+				"south": {"uv": [8, 0, 11, 3], "texture": "#0"},
+				"west": {"uv": [8, 0, 11, 3], "texture": "#0"},
+				"up": {"uv": [8, 3, 11, 6], "rotation": 270, "texture": "#0"},
+				"down": {"uv": [11, 0, 14, 3], "rotation": 90, "texture": "#0"}
+			}
+		}
+	]
+}
